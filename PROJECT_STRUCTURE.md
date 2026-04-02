@@ -7,28 +7,31 @@
 │   ├── manage.py
 │   ├── core/               # Main settings, URL routing, WSGI/ASGI
 │   ├── apps/               # Business Logic Modules
-│   │   ├── users/          # RBAC (Permissions), User Profiles, IT/Admin
-│   │   ├── sales/          # POS, Online Sales, B2B, B2C, Invoicing, QR
-│   │   ├── finance/        # Ledger, COA, Vouchers, Taxation, Auditing
-│   │   ├── inventory/      # Products, Warehousing, Distribution, Logistics
-│   │   ├── procurement/    # Vendor management, Purchasing, PO, Receivers
-│   │   ├── manufacturing/  # BOM, Production (Bakery/Cake shop), Consumables
-│   │   ├── hr/             # Payroll, GOSI, Attendance, Documents, Interviews
-│   │   ├── marketing/      # Loyalty, CRM, Aggregators, Coupons
-│   │   └── common/         # Base models, logging, localization utils
+│   │   ├── users/          # Permission Sets, Hierarchy, MFA
+│   │   ├── sales/          # POS, Pricing/Discount Engines, Barcode Masking
+│   │   ├── inventory/      # Stock Intelligence, Multi-purpose items, IBT
+│   │   ├── procurement/    # Vendor Cost Matrix, Purchasing, PO/LPO
+│   │   ├── finance/        # COA, Vouchers, Banking, Tax, G/L (IFRS/GAAP)
+│   │   ├── hr/             # GOSI, Payroll, Interviews, International workers
+│   │   ├── manufacturing/  # Production Control, BOM, Wastage
+│   │   ├── audit/          # Discrepancy reports, Auto-alerts to Branch Mgrs
+│   │   ├── automation/     # Periodic Jobs (Celery/Redis)
+│   │   ├── assets/         # IT hardware, Vehicles, Machinery
+│   │   └── common/         # Global Region Configurator (Tax/Standard/i18n)
 │   ├── requirements.txt
 │   └── tests/
 │
 ├── frontend/               # Next.js 14+ (TypeScript)
 │   ├── src/
-│   │   ├── app/           # App Router (Pages, Layouts)
-│   │   ├── components/    # Shadcn UI, Module-specific components
-│   │   ├── hooks/         # Custom React hooks for data fetching
-│   │   ├── lib/           # API Client (Axios/Fetch), Utils
+│   │   ├── app/           # i18n-routed pages ( [locale] structure )
+│   │   ├── components/    # RTL-aware layouts, Shadcn components
+│   │   ├── i18n/          # Locales (en.json, ar.json)
+│   │   ├── hooks/         # UseRTL, UseLocalization, UsePosState
+│   │   ├── lib/           # Axios interceptors for locale-headers
 │   │   ├── store/         # State Management (Zustand)
-│   │   └── types/         # TypeScript Interfaces
-│   ├── public/            # Static assets
-│   ├── tailwind.config.ts
+│   │   └── types/         # Localized data types
+│   ├── public/            # Localized assets (logos, images)
+│   ├── tailwind.config.ts # RTL plugin and custom logical properties
 │   └── package.json
 │
 ├── docs/                   # API Documentation, Database Diagrams
@@ -45,7 +48,7 @@
 | **State Management**| Zustand | Lightweight and robust for POS state handling. |
 | **API Protocol** | REST (OpenAPI 3.0) | Standard for high-interoperability and client integrations. |
 | **Auth** | JWT (SimpleJWT) | Stateless authentication across domains. |
-| **Database** | PostgreSQL | Relational integrity for financial balancing. |
+| **Database** | MySQL 8.0+ | High-performance relational data for financial balancing. |
 | **Task Queue** | Celery + Redis | Background payroll and report generation. |
 
 ## 3. Localization Strategy
