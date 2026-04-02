@@ -93,11 +93,12 @@ Centrus Retail is a high-performance, enterprise-grade ERP system designed for t
 
 ## 5. Technical Roadmap (Refined)
 
-### Phase 1: Foundation (Current)
-- [ ] Initialize Django Backend structure & Core Identity.
-- [ ] Initialize Next.js Frontend with i18n (Arabic/English) and RTL support.
-- [ ] Define RBAC architecture and Branch scoping.
-- [ ] Set up Authentication (JWT with Refresh cycles).
+### Phase 1: Foundation (In-Progress)
+- [x] Create project documents (Master Plan, Structure, Design, Site Map).
+- [x] Initialize Django Backend & MySQL (`centrus_retail_db`).
+- [x] Initialize Next.js Frontend (Shadcn + RTL + Offline Ready).
+- [ ] Define shared Core Models & RBAC logic.
+- [ ] Set up Authentication (JWT).
 
 ### Phase 2: Core Modules
 - [ ] Inventory Management (Multilingual Items, BOM, Warehouse).

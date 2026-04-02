@@ -1,112 +1,95 @@
-# Centrus Retail ERP - Enterprise Global Sitemap
+# Centrus Retail ERP - Global Enterprise Sitemap
 
-This document serves as the authoritative hierarchical architecture for the Centrus Retail ERP. It is designed to provide 360-degree observability and operational control across all enterprise departments, perfectly suited for multi-national retail chains and manufacturing hubs.
+This document defines the high-level functional architecture for the Centrus Retail ERP, incorporating professional-grade operational modules for Retail, CRM, Procurement, Manufacturing, Finance, and Advanced System Security.
 
----
+## 1. CRM & Retail Engagement (Customer Hub)
+*Strategic customer relationship management and front-of-house sales.*
 
-## 🏗️ 1. CORE INTELLIGENCE & INFRASTRUCTURE
-The foundation of the ERP, providing global settings and real-time observability.
+*   **POS Terminal Hub** (Touch-optimized store experience, multiple payment modes, and integrated cashier security)
+*   **Customer Master Cards** (Deep profile management: contact details, credit limits, and loyalty tracking)
+*   **Customer Segmentation** (Categorizing customers by behavior: High-Value, Frequent, Inactive for targeted marketing)
+*   **Loyalty & Reward Engine** (Management of points, redemption tiers, gift vouchers, and digital wallets)
+*   **Omni-channel Support Hub** (Integrated WhatsApp/SMS notifications for receipts, orders, and promotions)
+*   **Customer Ticketing (Service Desk)** (Managing customer complaints, returns, and service requests with SLA tracking)
+*   **Sales Quotes & Proformas** (Drafting commercial offers and temporary quotes before order conversion)
+*   **Sales Orders & Deliveries** (Managing back-orders, delivery bookings, and fulfillment statuses)
+*   **Sales Return & Credit Memos** (Processing returns, quality control, and financial refunds)
+*   **CRM Analytics** (RFM analysis: Recency, Frequency, Monetary tracking to predict customer churn)
 
-### **1.1 Global Dashboard & Executive Insights**
-- **Operations Explorer**: Real-time sales vs target monitoring (KPIs).
-- **Financial Pulse**: Cash flow, P&L (IFRS/GAAP view).
-- **Supply Chain Vitals**: Low stock alerts, Expiry trackers, Multi-branch performance comparisons.
-- **Store Switcher**: Seamless multi-tenant store navigation.
+## 2. Strategic Procurement & Sourcing (Inbound Hub)
+*Advanced purchasing lifecycle and vendor performance management.*
 
-### **1.2 Global Configuration & Regional Compliance**
-- **Country Configurator**: Dynamic localized settings (KSA, UAE, Kuwait, Bahrain, Qatar, Turkey, India, Pakistan, Nepal, US, Canada, EU).
-- **Standards Hub**: Selectable compliance (ZATKA, GST, VAT, KDV, IFRS, GAAP).
-- **Language & Cultural Engine**: Arabic (RTL), English (LTR), Turkish, Nepali, Hindi, German, etc.
-- **Barcode & Label Masking**: Advanced intelligent barcode parsing for weighing scales/POS.
+*   **Vendor Master Cards** (Supplier data: tax IDs, lead times, and preferred currencies)
+*   **Purchase Requisitions (PR)** (Internal requests for stock/services before a formal PO is created)
+*   **Requests for Quote (RFQ)** (Inviting bids from multiple suppliers to select the best price/quality ratio)
+*   **Vendor Price Catalogs** (Importing and tracking supplier price lists to ensure billing accuracy)
+*   **Purchase Orders (PO)** (Committing to inbound goods, tracking arrival dates, and partial shipments)
+*   **PO Approval Workflow** (Hierarchical approval system based on PO value or department budget)
+*   **Purchase Invoices** (Final recognition of vendor liability and landing cost calculations)
+*   **Vendor Ledger & AR Reconciliation** (Managing payables, settlements, and debit memo adjustments)
+*   **Vendor Performance Scoring** (Automatic rating of suppliers based on lead-time accuracy and price consistency)
 
----
+## 3. Inventory & Logistics (SCM Hub)
+*High-precision stock control across multiple warehouses and shelf locations.*
 
-## 🛒 2. RETAIL & SALES ECOSYSTEM (OMNI-CHANNEL)
-A high-performance transaction system for POS terminals and global e-commerce.
+*   **Item Master Hub** (Universal SKU data: barcodes, multiple dimensions, VAT groups, and cost matrices)
+*   **Item Ledger Entries** (The central audit log for every single stock intake, sale, and movement)
+*   **Bin & Shelf Management** (Defining aisle/shelf locations for precise stock positioning in warehouses)
+*   **Replenishment Worksheets** (Automated stock ordering based on safety stock, lead times, and max/min levels)
+*   **Transfer Orders** (Controlled movement of stock between stores, branches, and central warehouses)
+*   **Physical Inventory / Stocktaking** (Cyclic counts, physical verification, and discrepancy reconciliation)
+*   **Damage & Expiry Tracking** (Managing shelf-life alarms, quarantining damaged stock, and write-off logs)
+*   **Stockkeeping Units (SKUs)** (Tracking the same item's performance and levels per specific location)
+*   **Inbound & Outbound Gates** (Logging vehicle arrivals, departures, and physical goods verification)
 
-### **2.1 Point of Sale (POS) High-Speed Hub**
-- **Counter Operations**: Scan/Search, Suspend/Resume, Suspend transactions, Item-level or Invoice-level discounts.
-- **Advanced Promotions**: 
-    - Quantity deals (BOGO, B5G1, Tiered pricing).
-    - Combo bundles (Product A + Product B combo).
-    - Invoice-level thresholds (Invoice >= 100 SAR special drops).
-- **Payments & Returns**: Multi-method (Cash, Card, Loyalty, Gift Cards), partial/full returns.
+## 4. Manufacturing & Assembly (Production Hub)
+*Processing materials into finished retail goods (e.g., bakeries or packaging sections).*
 
-### **2.2 Sales Fulfillment & Compliance**
-- **Transaction History**: Real-time audit of every sale, refund, and ZATKA/VAT logs.
-- **E-commerce & Aggregator Bridge**: Native integrations for Talabat, Hungerstation, Deliveroo (Orders & Commissions & Settlements).
-- **B2B / Wholesale Sales**: Pro-forma invoices, Bulk credit terms, Customer ledger entries.
+*   **Bills of Materials (BOM)** (Recipes and formulas for assembled or processed products)
+*   **Production Orders** (Scheduling and executing the manufacturing of items from raw materials)
+*   **Consumption & Output Journals** (Recording raw material use and finished goods production output)
+*   **Manufacturing Costing Rolls** (Automatic calculation of standard costs based on material/labor inputs)
 
----
+## 5. Financial Management (Finance Hub)
+*Structural accounting compliant with local and international standards (VAT, IFRS).*
 
-## 📦 3. SUPPLY CHAIN, WAREHOUSING & PRODUCTION
-Complex logistics management from vendor procurement to final shelf-stock.
+*   **Chart of Accounts (COA)** (The structural ledger hierarchy of the entire business)
+*   **General Ledger (GL) Hub** (The central source of truth for all postable financial transactions)
+*   **Journal Entries** (Manual ledger postings, period closing entries, and reconciliation adjustments)
+*   **Tax Control Hub (VAT/GST)** (Setting regional tax rates and generating government-ready tax files)
+*   **Banking & Reconciliation** (Managing multiple bank accounts, petty cash, and statement matching)
+*   **Fixed Asset Register** (Tracking company property, vehicles, and furniture along with depreciation)
+*   **Cash Flow & Budgeting** (Liquidity projections and department-wise budget tracking)
+*   **Inter-Company Postings** (Managing financial transactions between different legal entities or branches)
 
-### **3.1 Inventory Intelligence Center**
-- **Unified Product Catalog**: Categorized by purpose (Resale, Consumables, Production raw-mats, Construction/Repairs, Gifts/Promos).
-- **Advanced Warehouse Hub**: Multi-bin management, Lot/Serial tracking, Temperature/Expiry alerts.
-- **Inter-branch Transfers (IBT)**: Request → Approval → Transit Tracking → Receipt (GRN).
+## 6. HR, Payroll & Workforce
+*Operational management of staff and payroll processing.*
 
-### **3.2 Procurement & Vendor Ecosystem**
-- **Multi-Vendor Cost Matrix**: Link one item to multiple vendors with separate costs, lead times, and vendor-item codes.
-- **Purchasing Cycles**: LPO Creation → Vendor Approval → Receiving (Scan-to-Receive) → Auto-Voucher posting.
-- **Supplier Rebates**: Track and calculate vendor rebates and performance.
+*   **Employee Master** (Contracts, legal documents, contact info, and emergency details)
+*   **Attendance & Rota** (Shift management, biometric logs, overtime, and time-sheets)
+*   **Payroll Engine** (Salary calculation, deductions, allowance management, and bank transfer files)
+*   **Employee Self-Service (ESS)** (Gateway for staff to request leaves and view payslips online)
+*   **Asset Assignment** (Tracking company tools/vehicles assigned to specific staff members)
 
-### **3.3 Manufacturing & Production (BOM)**
-- **Production Hub**: Bakery/Kitchen/Production orders, Auto-deducting raw materials based on BOM.
-- **Wastage & Consumption**: Tracking raw material loss vs produced output.
+## 7. BI, Analytics & Report Builder
+*Universal data extraction and strategic reporting.*
 
----
+*   **Standard Report Library** (Pre-built Sales, Purchase, Inventory, and Finance reports)
+*   **Dynamic Report Builder** (Ad-hoc query tool for creating custom data views and export schemas)
+*   **Executive KPI Dashboards** (Real-time revenue, stock turnover, and net margin visualization)
+*   **Discrepancy Reporting** (Highlighting abnormal activities like negative stock or price overrides)
 
-## 👥 4. HRMS & INTERNAL AFFAIRS
-Comprehensive workforce management with regional legal compliance.
+## 8. Security & System Governance (Technical Hub)
+*Critical infrastructure, forensic auditing, and security controls.*
 
-### **4.1 Employee Lifecycle Manager**
-- **Personnel Central**: Digital files (Passport, ID, Insurance, National Address).
-- **Recruitment Suite**: Vacancy → Interviews → Offer Letter → Onboarding.
-- **Internal Affairs**: Insurance expiry alerts, GOSI/Labor Law tracking per region.
-
-### **4.2 Payroll & Compensation**
-- **Dynamic Payroll Engine**: Auto-deductions, Increments/Decrements, Incentives/KPI linked payouts.
-- **In-country Processing**: WPS (UAE), SIP (KSA/GCC banking), Localization for India/EU tax.
-
----
-
-## 💰 5. FINANCE, ACCOUNTING & CORPORATE AUDIT
-The financial backbone, supporting complex multinational standards.
-
-### **5.1 Financial Control & G/L**
-- **Adaptive Ledger**: IFRS and GAAP reporting layers on a single Chart of Accounts (COA).
-- **Journal & Vouchers**: Auto-vouchers from Sales/Purchase vs Manual Postings with Full Audit Logs.
-- **Banking & Reconciliation**: Bank statement importers, Bank-to-Cash reconciliation, Credit Card clearing.
-- **A/R & A/P Management**: Vendor/Customer aging, PDCs (Post Dated Checks), Multi-currency settlements.
-
-### **5.2 Taxation & Auditing**
-- **Global Tax Hub**: VAT/GST/TDS auto-calculators and filing summary exports.
-- **Petty Cash Control**: Multi-department petty cash flows and expense verification.
-
----
-
-## 🔍 6. AUDIT, VISIBILITY & AUTOMATION
-360-degree observability and background task orchestration.
-
-### **6.1 Intelligence & Discrepancy Audits**
-- **Operational Auditing**: "Ordered more/Sold less" analysis, Stock missing/Adjustment tools (Who/What/Why/How).
-- **Global Action Logs**: Universal audit search (Detailed field-level Diffs, Old value vs New value).
-- **Back-order Automation**: Auto-flagging delays to Branch Managers and Auditors.
-
-### **6.2 Automation & Job Scheduler**
-- **Enterprise Task Manager**: Create, schedule, and run periodic jobs for any module (PO, Sales, Postings).
-- **System Job Logs**: Monitor every background worker and system-level task.
-
-### **6.3 System Administration (IT Control)**
-- **Identity Orchestrator**: Users, Multi-factor auth (MFA), Granular Permission Sets, Custom Role builder.
-- **UI & System Preferences**: Barcode masking rules, QR signature setup, Localized Email/SMS templates.
-
----
-
-## 📊 7. STRATEGIC BI & DATA HUB
-Advanced data visualizations for decision-makers.
-- **Sales Performance BI**: Comparative store analytics.
-- **Financial Consolidation**: Multi-region group reporting.
-- **Predictive Inventory**: Seasonal stock requirement AI.
+*   **User & Session Management** (Control of active logins, remote terminal sessions, and multi-factor auth)
+*   **RBAC Security Groups** (Defining fine-grained permissions for each module and action)
+*   **Forensic Audit Trail** (Extremely deep logging: 'Who modified which specific field, from which IP, and at what millisecond?')
+*   **Investigation Dashboard** (Specialized tool for investigating suspicious transaction patterns or inventory shrinkages)
+*   **Terminal Health Diagnostics** (Real-time monitoring of POS hardware health, RAM/CPU load, and printer connectivity)
+*   **Database Admin & Indexing** (Monitoring database performance, indexing health, and query optimization)
+*   **Backup & Disaster Recovery** (Automated scheduled backups, off-site storage sync, and restore verification tests)
+*   **Security Incident Logs** (Tracking failed login attempts, unauthorized access trials, and security breaches)
+*   **System Maintenance Scheduler** (Defining windows for automated data purging, log cleaning, and system updates)
+*   **Localization (L10n) Settings** (Global currencies hub, regional date formats, and multi-language translation strings)
+*   **API & Web Service Gateway** (Monitoring external integrations with e-commerce, aggregators, and governmental portals)
